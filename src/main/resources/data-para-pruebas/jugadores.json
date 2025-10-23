@@ -1,0 +1,17 @@
+[
+  { "nombre": "Franco Armani", "posicion": "Arquero" },
+  { "nombre": "Enzo Pérez", "posicion": "Mediocampista" },
+  { "nombre": "Darío Benedetto", "posicion": "Delantero" },
+  { "nombre": "Cristian Pavón", "posicion": "Extremo" },
+  { "nombre": "Lisandro López", "posicion": "Defensor" },
+  { "nombre": "Gabriel Hauche", "posicion": "Delantero" },
+  { "nombre": "Federico Girotti", "posicion": "Delantero" },
+  { "nombre": "Ezequiel Centurión", "posicion": "Arquero" },
+  { "nombre": "Nicolás Tagliafico", "posicion": "Defensor" },
+  { "nombre": "Rodrigo De Paul", "posicion": "Mediocampista" },
+  { "nombre": "Lautaro Martínez", "posicion": "Delantero" },
+  { "nombre": "Paulo Dybala", "posicion": "Delantero" },
+  { "nombre": "Germán Pezzella", "posicion": "Defensor" },
+  { "nombre": "Giovani Lo Celso", "posicion": "Mediocampista" },
+  { "nombre": "Emiliano Martínez", "posicion": "Arquero" }
+]

@@ -1,0 +1,27 @@
+[
+  {
+    "nombre": "Marcelo Gallardo",
+    "salario": 1200000,
+    "fechaContratacion": "2018-01-15"
+  },
+  {
+    "nombre": "Carlos Bianchi",
+    "salario": 950000,
+    "fechaContratacion": "2014-07-01"
+  },
+  {
+    "nombre": "Lionel Scaloni",
+    "salario": 1500000,
+    "fechaContratacion": "2019-09-20"
+  },
+  {
+    "nombre": "Diego Simeone",
+    "salario": 2500000,
+    "fechaContratacion": "2015-03-10"
+  },
+  {
+    "nombre": "Ricardo Gareca",
+    "salario": 850000,
+    "fechaContratacion": "2016-06-05"
+  }
+]
