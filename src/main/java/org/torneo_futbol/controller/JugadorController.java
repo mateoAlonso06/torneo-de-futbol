@@ -11,6 +11,8 @@ import org.springframework.web.bind.annotation.*;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
 import org.torneo_futbol.dtos.request.JugadorRequestDTO;
 import org.torneo_futbol.dtos.response.JugadorResponseDTO;
+import org.torneo_futbol.model.Jugador;
+import org.torneo_futbol.service.implementations.JugadorService;
 import org.torneo_futbol.service.interfaces.IJugadorService;
 
 import java.net.URI;

@@ -26,6 +26,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import java.util.List;
 import java.util.Optional;
+import java.util.Set;
 
 @ExtendWith(MockitoExtension.class)
 public class EquipoServiceTest {
@@ -49,14 +50,8 @@ public class EquipoServiceTest {
         Pageable pageable = PageRequest.of(0, 10);
 
         List<Equipo> equipos = List.of(
-                Equipo.builder()
-                        .id(1)
-                        .nombre("River")
-                        .build(),
-                Equipo.builder()
-                        .id(2)
-                        .nombre("Boca")
-                        .build()
+                new Equipo(),
+                new Equipo()
         );
 
         EquipoResponseDTO dto1 = new EquipoResponseDTO(1, "River", null, null, null, null);
@@ -245,10 +240,11 @@ public class EquipoServiceTest {
     @Test
     public void deleteEquipo_whenEquipoHasNoRelations_thenDeletesEquipo() {
         Integer id = 1;
-        Equipo  equipoSaved = new Equipo(id, "Racing", null, null, null, null);
+        Equipo equipoSaved = new Equipo(1, "Racing",  Set.of(), Set.of(), null, null);
 
         Mockito.when(equipoRepository.findByIdWithAllRelations(id)).thenReturn(Optional.of(equipoSaved));
-        equipoService.deleteEquipo(id);
+
+        assertDoesNotThrow(() -> equipoService.deleteEquipo(id));
 
         Mockito.verify(equipoRepository, Mockito.times(1)).findByIdWithAllRelations(id);
     }

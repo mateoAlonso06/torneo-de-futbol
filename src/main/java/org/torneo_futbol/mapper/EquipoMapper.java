@@ -19,6 +19,8 @@ public interface EquipoMapper {
     @Mapping(target = "torneosIds", expression = "java(torneosToIds(equipo.getTorneos()))")
     EquipoResponseDTO toDTO(Equipo equipo);
 
+    @Mapping(target = "jugadores", ignore = true)
+    @Mapping(target = "torneos", ignore = true)
     Equipo toEntity(EquipoRequestDTO equipoRequestDTO);
 
     // Convierte un Set de Jugador a un Set de IDs

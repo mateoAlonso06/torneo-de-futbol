@@ -10,7 +10,6 @@ import java.util.*;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
-@Builder
 public class Equipo {
     @Id
     @GeneratedValue(strategy = GenerationType.SEQUENCE)
@@ -31,6 +30,8 @@ public class Equipo {
 
     @OneToOne(mappedBy = "equipo")
     private DirectorTecnico directorTecnico;
+
+
 
     @Override
     public boolean equals(Object o) {
